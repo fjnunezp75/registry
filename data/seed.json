@@ -48,7 +48,7 @@
     "version": "2.1.0",
     "icons": [
       {
-        "src": "https://gpubridge.xyz/favicon.ico",
+        "src": "https://gpubridge.io/favicon.ico",
         "mimeType": "image/x-icon"
       }
     ],
@@ -63,7 +63,7 @@
         },
         "environmentVariables": [
           {
-            "description": "GPU-Bridge API key (get one at https://gpubridge.xyz). Starts with gpub_. Optional if using x402 micropayments.",
+            "description": "GPU-Bridge API key (get one at https://gpubridge.io). Starts with gpub_. Optional if using x402 micropayments.",
             "isRequired": false,
             "isSecret": true,
             "name": "GPUBRIDGE_API_KEY"
